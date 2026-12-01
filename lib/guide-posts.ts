@@ -24,6 +24,53 @@ export type GuidePost = {
 
 export const GUIDE_POSTS: GuidePost[] = [
   {
+    slug: "checklist-set-video-noleggio-attrezzatura",
+    title: "Checklist del set video: cosa controllare prima di noleggiare",
+    description:
+      "Una checklist pratica per preparare un set video con attrezzatura a noleggio: camera, audio, luci, supporti e accessori da verificare prima di inviare la richiesta.",
+    date: "2026-12-01",
+    relatedCategories: ["camere", "audio", "luci", "stativi-cavalletti"],
+    intro:
+      "Quando si noleggia, i problemi sul set nascono quasi sempre da un dettaglio dimenticato: una batteria in meno, un cavo non adatto, un supporto troppo leggero. Una checklist fatta prima della richiesta evita di accorgersene a lavoro iniziato.",
+    sections: [
+      {
+        heading: "Definisci il lavoro prima del materiale",
+        paragraphs: [
+          "Scrivi in poche righe cosa devi girare: tipo di video, numero di persone riprese, durata della giornata, interno o esterno, se serve muoversi tra più location. Da qui deriva tutto il resto, ed è anche l'informazione più utile per preparare un preventivo corretto.",
+          "Indica le date con un margine: ritiro e riconsegna sono su appuntamento, quindi conviene lasciare il tempo di provare il materiale prima del giorno di ripresa.",
+        ],
+      },
+      {
+        heading: "Camera, ottiche e alimentazione",
+        paragraphs: [
+          "Verifica che camera e ottica siano compatibili tra loro (attacco, formato del sensore) e che il materiale scelto copra le inquadrature che ti servono. Le schede nel catalogo sono la fonte aggiornata per caratteristiche e compatibilità.",
+          "Pensa all'alimentazione per l'intera giornata, non solo per le prime ore: batterie, caricatori e schede di memoria sufficienti per le riprese previste. Se non sei sicuro delle quantità, chiedilo nella richiesta.",
+        ],
+      },
+      {
+        heading: "Audio e luci: i due punti che si sottovalutano",
+        paragraphs: [
+          "Controlla come arriverà il suono in camera o nel registratore: microfoni, ricevitori, cavi, cuffie per l'ascolto. Un audio pulito si decide prima di girare, non in montaggio.",
+          "Per le luci considera lo spazio disponibile, la presa di corrente più vicina e l'eventuale uso di batterie. Modificatori e supporti fanno parte del kit, quindi vanno inclusi nella lista fin dall'inizio.",
+        ],
+      },
+      {
+        heading: "Supporti e piccoli accessori",
+        paragraphs: [
+          "Treppiede, stativi per le luci, zavorre, prolunghe e adattatori sono le voci che si dimenticano più spesso. Segnali sulla lista anche tutto ciò che hai già e vuoi riutilizzare, così si evitano doppioni e dimenticanze.",
+          "Se il lavoro è fuori sede, pensa a come trasporterai il materiale e a chi lo gestirà sul set.",
+        ],
+      },
+      {
+        heading: "Invia la richiesta con la lista pronta",
+        paragraphs: [
+          "Con la checklist in mano, aggiungi al kit il materiale dal catalogo, scegli le date e invia la richiesta. Verifichiamo la disponibilità e ti inviamo un preventivo: nessuna conferma arriva prima di questo passaggio.",
+          "Al ritiro, a Palestrina su appuntamento, controlla insieme a noi che il materiale corrisponda alla tua richiesta e prova ciò che ti serve prima di partire.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "quale-camera-noleggiare-intervista-video",
     title: "Quale camera noleggiare per un'intervista video",
     description:
