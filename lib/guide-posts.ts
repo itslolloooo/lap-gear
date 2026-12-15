@@ -24,6 +24,53 @@ export type GuidePost = {
 
 export const GUIDE_POSTS: GuidePost[] = [
   {
+    slug: "come-preparare-richiesta-noleggio-attrezzatura-video",
+    title: "Come preparare una richiesta di noleggio video a Roma",
+    description:
+      "Cosa indicare nella richiesta di noleggio per ricevere un preventivo preciso: progetto, date, luogo di ripresa, kit e ritiro a Palestrina.",
+    date: "2026-12-15",
+    relatedCategories: ["camere", "audio", "luci", "stativi-cavalletti"],
+    intro:
+      "Una richiesta di noleggio chiara fa risparmiare tempo a tutti: si verifica prima la disponibilità e si arriva a un preventivo senza troppi scambi di messaggi. Ecco cosa conviene preparare prima di inviarla.",
+    sections: [
+      {
+        heading: "Racconta il progetto in poche righe",
+        paragraphs: [
+          "Indica che cosa devi girare: un'intervista, un evento, un video per i social, un set in studio. Il tipo di lavoro guida la scelta del kit molto più di una lista di modelli.",
+          "Aggiungi la durata prevista delle riprese e se lavori da solo o con una troupe. Sono informazioni semplici, ma permettono di capire se servono, ad esempio, più batterie o un secondo punto di ripresa.",
+        ],
+      },
+      {
+        heading: "Date e orari: sii preciso",
+        paragraphs: [
+          "Scrivi il giorno di inizio, il giorno di fine e, se lo sai, l'orario in cui ti serve il materiale. Se le date non sono ancora certe, indica un intervallo e segnalalo nella richiesta.",
+          "Ricorda che il ritiro avviene su appuntamento a Palestrina, in Via Prenestina Nuova 291: tienine conto quando pianifichi la giornata prima delle riprese.",
+        ],
+      },
+      {
+        heading: "Dove girerai",
+        paragraphs: [
+          "Specifica se le riprese sono in interno o in esterno, in studio o in location, a Roma, a Roma Est o a Palestrina. Un set all'aperto richiede considerazioni diverse da una stanza chiusa, soprattutto per luci e audio.",
+          "Se la location ha vincoli (poco spazio, niente prese di corrente vicine, ambienti rumorosi), scrivilo: è tra le cose più utili da conoscere in anticipo.",
+        ],
+      },
+      {
+        heading: "Parti dalle categorie, poi scegli il materiale",
+        paragraphs: [
+          "Non serve conoscere a memoria ogni prodotto. Puoi partire dalle pagine di categoria (camere, audio, luci, stativi e cavalletti) per farti un'idea di cosa esiste, poi consultare il catalogo e aggiungere al kit ciò che ti sembra adatto.",
+          "Per caratteristiche e prezzi fai sempre riferimento alla scheda del singolo prodotto, che è la fonte aggiornata. Se hai dubbi su una combinazione, scrivilo nella richiesta e ne parliamo prima del preventivo.",
+        ],
+      },
+      {
+        heading: "Cosa succede dopo l'invio",
+        paragraphs: [
+          "Inviare il kit dal sito è una richiesta, non una prenotazione confermata: verifichiamo la disponibilità e ti inviamo un preventivo. Solo dopo il tuo ok si procede con i passi successivi.",
+          "Più la richiesta è completa, più il preventivo sarà vicino alle tue esigenze reali. Se manca qualcosa, ti scriviamo per chiarire prima di andare avanti.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "quale-camera-noleggiare-intervista-video",
     title: "Quale camera noleggiare per un'intervista video",
     description:
